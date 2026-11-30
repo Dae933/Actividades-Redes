@@ -1,0 +1,9 @@
+options {
+        directory "/var/cache/bind";
+        listen-on { 127.0.0.1; 10.10.10.12; };
+        listen-on-v6 { none; };
+        allow-query { any; };
+        recursion no;
+        allow-transfer { none; };
+        dnssec-validation no;
+};

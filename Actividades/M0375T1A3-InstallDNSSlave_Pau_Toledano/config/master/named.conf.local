@@ -1,0 +1,7 @@
+zone "pau.lab" {
+        type primary;
+        file "/etc/bind/zones/db.pau.lab";
+        notify yes;
+        allow-transfer { 10.10.10.12; };
+        also-notify { 10.10.10.12; };
+};

@@ -1,0 +1,14 @@
+$TTL 86400
+@       IN SOA  ns1.pau.lab. admin.pau.lab. (
+                2026113002 ; serial
+                3600       ; refresh
+                1800       ; retry
+                604800     ; expire
+                86400 )    ; negative cache TTL
+@       IN NS   ns1.pau.lab.
+@       IN NS   ns2.pau.lab.
+ns1     IN A    10.10.10.11
+ns2     IN A    10.10.10.12
+nginx   IN A    10.10.10.10
+www     IN CNAME nginx
+test    IN A    10.10.10.99

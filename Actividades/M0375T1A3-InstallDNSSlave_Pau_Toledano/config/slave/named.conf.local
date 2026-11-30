@@ -1,0 +1,5 @@
+zone "pau.lab" {
+        type secondary;
+        primaries { 10.10.10.11; };
+        file "/var/cache/bind/db.pau.lab";
+};
